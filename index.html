@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text to Image (cGAN - Emojis)</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Emotion Text-to-Image (cGAN)</h1>
+      <p class="subtitle">
+        Enter an emotion like <code>happy</code> or <code>sad</code>. The backend generates a
+        64x64 emoji-style face image.
+      </p>
+
+      <section class="card">
+        <label for="emotionInput">Emotion</label>
+        <input
+          id="emotionInput"
+          type="text"
+          placeholder="happy, sad, angry, surprised"
+          autocomplete="off"
+        />
+
+        <div class="row">
+          <button id="generateBtn" type="button">Generate Image</button>
+          <span id="status" class="status" aria-live="polite"></span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Generated Result</h2>
+        <div class="result">
+          <img id="outputImage" alt="Generated emoji face" />
+        </div>
+
+        <a
+          id="downloadLink"
+          class="download"
+          href="#"
+          download="generated.png"
+          style="display: none"
+        >
+          Download image
+        </a>
+      </section>
+
+      <footer class="hint">
+        Tip: Train once using <code>python backend/train.py</code>, then run the server.
+      </footer>
+    </main>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
+

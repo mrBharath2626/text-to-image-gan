@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Node (in case you add it later)
+node_modules/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
